@@ -18,3 +18,5 @@ round-trip min/avg/max/stddev = 4.226/45.309/96.800/38.503 ms
 ```
 
 You can see the IP address of this Bond is `192.100.0.61`.
+
+**NOTE**: It is _highly_ recommended you use a static IP Address. If not, your router may change the IP Address of your Bond, especially if the router restarts. Directions for how to do this vary by router, but you can Google something like "Set static IP address for [insert your router name]".
